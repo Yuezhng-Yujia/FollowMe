@@ -1,0 +1,212 @@
+{
+    "name": "Follow Me!",
+    "sourceDir": ".",
+    "targetDir": "FollowMe",
+    "url": "https://github.com/fluffy-mods/FollowMe",
+    "version": {
+        "major": 6,
+        "minor": 0,
+        "build": 110
+    },
+    "author": {
+        "name": "Fluffy",
+        "url": "https://github.com/fluffy-mods/",
+        "email": "fluffy.l2032@gmail.com"
+    },
+    "git": {
+        "owner": "fluffy-mods",
+        "repo": "FollowMe",
+        "url": "https://github.com/fluffy-mods/FollowMe"
+    },
+    "dependencies": [
+        {
+            "type": "required",
+            "id": "brrainz.harmony",
+            "name": "Harmony",
+            "steamId": 2009463077,
+            "download": "https://github.com/pardeike/HarmonyRimWorld/releases/latest"
+        }
+    ],
+    "changelog": [
+        {
+            "date": "2022-02-26T16:07:40.000Z",
+            "message": "Update description",
+            "author": {
+                "name": "Fluffy",
+                "email": "fluffy.l2032@gmail.com"
+            },
+            "hash": "275f7352906e83be3f0fc0ec95b0b647ea9b03ee"
+        },
+        {
+            "date": "2021-08-13T08:11:44.000Z",
+            "message": "French translation",
+            "author": {
+                "name": "stiphendor",
+                "email": "82418064+stiphendor@users.noreply.github.com"
+            },
+            "hash": "fe47a2799cc47a94e4780f16753f4d72a3d68036"
+        },
+        {
+            "date": "2021-08-11T08:21:19.000Z",
+            "message": "Update Japanese translation",
+            "author": {
+                "name": "Proxyer",
+                "email": "proxyer666@gmail.com"
+            },
+            "hash": "ef561447aea17c4d44879c335e80f0d194a1ba53"
+        },
+        {
+            "date": "2021-08-10T21:44:19.000Z",
+            "message": "update preview image",
+            "author": {
+                "name": "Fluffy",
+                "email": "fluffy.l2032@gmail.com"
+            },
+            "hash": "36e6e97adcc7d2a23a91a4145617ce0588b64258"
+        },
+        {
+            "date": "2021-08-10T20:36:05.000Z",
+            "message": "add 'Royalty Watch' camera",
+            "author": {
+                "name": "Fluffy",
+                "email": "fluffy.l2032@gmail.com"
+            },
+            "hash": "843b972ebf9e3f47907b1215918ab2261ebab6da"
+        },
+        {
+            "date": "2021-08-10T20:01:29.000Z",
+            "message": "initial 1.3 update",
+            "author": {
+                "name": "Fluffy",
+                "email": "fluffy.l2032@gmail.com"
+            },
+            "hash": "4f3105eab8b9b4527b08fe825f338b327dbab442"
+        }
+    ],
+    "contributions": [
+        {
+            "hash": "3a95353696bbf0f8871dae25236dce73b56dab17",
+            "author": "Proxyer",
+            "description": "Update Japanese Translation for 4.8.94 (#34)",
+            "suppressed": true
+        },
+        {
+            "hash": "65c00256d5ca21cb24332ddc034caed474d61cdd",
+            "author": "Proxyer",
+            "description": "Russian translation",
+            "suppressed": true
+        },
+        {
+            "hash": "0f8f7b14acc0fcf908f06663203c624b48015b56",
+            "author": "xProtosx",
+            "description": "Russian translation"
+        },
+        {
+            "hash": "17d5289f3ddc9f176bf5bb3aed9ff216655d54f7",
+            "author": "Proxyer",
+            "description": "Update Japanese Translation for v3.4.71 (#24)",
+            "suppressed": true
+        },
+        {
+            "hash": "4e32b0339be6a6cd3d5b9a61d5b2c163f9b0b640",
+            "author": "Jorge Martínez",
+            "description": "Spanish translations"
+        },
+        {
+            "hash": "eef73a68aba956d4d219dd060b50a2bf4c8c8871",
+            "author": "Oleksii Bespalov",
+            "description": "Fix settings saving"
+        },
+        {
+            "hash": "722c71a7f1d30606cd66e44d9600b3af5ac8b446",
+            "author": "Kroeze",
+            "description": "'Release v0.18.2.2 [nolog]'",
+            "suppressed": true
+        },
+        {
+            "hash": "bda44d8b034d76ae0eb1efc7a1c16401ee75c0ed",
+            "author": "Proxyer",
+            "description": "Update Japanese translation",
+            "suppressed": true
+        },
+        {
+            "hash": "6e9507f262b6e37d9b070fa1ce8e35f79eb3bbd2",
+            "author": "Proxyer",
+            "description": "Japanese translation"
+        },
+        {
+            "hash": "75a5a6f01ef5bcde0da2f93574f1897fcfa064ba",
+            "author": "duduluu",
+            "description": "Chinese translation"
+        },
+        {
+            "hash": "ef561447aea17c4d44879c335e80f0d194a1ba53",
+            "author": "Proxyer",
+            "description": "Update Japanese translation",
+            "suppressed": true
+        },
+        {
+            "hash": "fe47a2799cc47a94e4780f16753f4d72a3d68036",
+            "author": "stiphendor",
+            "description": "French translation"
+        }
+    ],
+    "contributors": {
+        "xProtosx": [
+            {
+                "hash": "0f8f7b1",
+                "author": "xProtosx",
+                "description": "Russian translation"
+            }
+        ],
+        "Jorge Martínez": [
+            {
+                "hash": "4e32b03",
+                "author": "Jorge Martínez",
+                "description": "Spanish translations"
+            }
+        ],
+        "Oleksii Bespalov": [
+            {
+                "hash": "eef73a6",
+                "author": "Oleksii Bespalov",
+                "description": "Fix settings saving"
+            }
+        ],
+        "Proxyer": [
+            {
+                "hash": "6e9507f",
+                "author": "Proxyer",
+                "description": "Japanese translation"
+            }
+        ],
+        "duduluu": [
+            {
+                "hash": "75a5a6f",
+                "author": "duduluu",
+                "description": "Chinese translation"
+            }
+        ],
+        "stiphendor": [
+            {
+                "hash": "fe47a27",
+                "author": "stiphendor",
+                "description": "French translation"
+            }
+        ]
+    },
+    "attributions": [
+        {
+            "description": "preview video camera icon",
+            "author": "Freepik",
+            "license": "BY-NC",
+            "url": "https://www.freepik.com/"
+        },
+        {
+            "description": "preview flat pin icon",
+            "author": "Freepik",
+            "license": "BY-NC",
+            "url": "https://freepik.com/"
+        }
+    ]
+}

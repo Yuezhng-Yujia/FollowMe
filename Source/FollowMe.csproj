@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <RootNamespace>FollowMe_</RootNamespace>
+        <AssemblyName>FollowMe</AssemblyName>
+        <TargetFramework>net472</TargetFramework>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <AssemblyTitle>FollowMe</AssemblyTitle>
+        <Company>Fluffy</Company>
+        <Product>FollowMe</Product>
+        <Copyright>Copyright © 2015-2021</Copyright>
+        <DebugType>portable</DebugType>
+        <LangVersion>9</LangVersion>
+        <OutputPath>..\Assemblies\</OutputPath>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4633" />
+        <PackageReference Include="Lib.Harmony" Version="2.3.3" ExcludeAssets="runtime" />
+        <ProjectReference Include="..\..\BetterKeybinding\BetterKeybinding.csproj" />
+    </ItemGroup>
+</Project>
