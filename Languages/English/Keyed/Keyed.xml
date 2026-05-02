@@ -1,29 +1,39 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
 
-	<FollowMe.Cancel>No longer following {0}.</FollowMe.Cancel>
-	<FollowMe.Follow>Following {0}.</FollowMe.Follow>
+        <FollowMe.Cancel>No longer following {0}.</FollowMe.Cancel>
+        <FollowMe.Follow>Following {0}.</FollowMe.Follow>
 
-	<Fluffy.FollowMe>Follow Me!</Fluffy.FollowMe>
-	<FollowMe.RejectMultiple>Can not follow, multiple selections.</FollowMe.RejectMultiple>
-	<FollowMe.RejectNoSelection>Can not follow, nothing selected.</FollowMe.RejectNoSelection>
-	<FollowMe.RejectNotAThing>Can not follow, selection is not a thing.</FollowMe.RejectNotAThing>
+        <Fluffy.FollowMe>Follow Me!</Fluffy.FollowMe>
+        <FollowMe.RejectMultiple>Can not follow, multiple selections.</FollowMe.RejectMultiple>
+        <FollowMe.RejectNoSelection>Can not follow, nothing selected.</FollowMe.RejectNoSelection>
+        <FollowMe.RejectNotAThing>Can not follow, selection is not a thing.</FollowMe.RejectNotAThing>
 
-	<FollowMe.Notifications>Show notifications</FollowMe.Notifications>
-	<FollowMe.Notifications.Tooltip>Should notifications be shown when the followed target changes?</FollowMe.Notifications.Tooltip>
-	<FollowMe.Sounds>Play sounds</FollowMe.Sounds>
-	<FollowMe.Sounds.Tooltip>Should a sound be played when the followed target changes?</FollowMe.Sounds.Tooltip>
-	<FollowMe.EdgeDetection>Mouse edge detection</FollowMe.EdgeDetection>
-	<FollowMe.EdgeDetection.Tooltip>Should we stop following when the mouse is near the edge of the screen?</FollowMe.EdgeDetection.Tooltip>
+        <FollowMe.Notifications>Show notifications</FollowMe.Notifications>
+        <FollowMe.Notifications.Tooltip>Should notifications be shown when the followed target changes?</FollowMe.Notifications.Tooltip>
+        <FollowMe.Sounds>Play sounds</FollowMe.Sounds>
+        <FollowMe.Sounds.Tooltip>Should a sound be played when the followed target changes?</FollowMe.Sounds.Tooltip>
+        <FollowMe.EdgeDetection>Mouse edge detection</FollowMe.EdgeDetection>
+        <FollowMe.EdgeDetection.Tooltip>Should we stop following when the mouse is near the edge of the screen?</FollowMe.EdgeDetection.Tooltip>
+        <FollowMe.SmoothCamera>Smooth camera</FollowMe.SmoothCamera>
+        <FollowMe.SmoothCamera.Tooltip>When enabled, the camera will smoothly interpolate towards the followed target instead of jumping directly. This reduces jitter when following moving pawns.</FollowMe.SmoothCamera.Tooltip>
+        <FollowMe.SmoothSpeed>Smooth speed</FollowMe.SmoothSpeed>
+        <FollowMe.SmoothSpeed.Tooltip>Camera smooth tracking speed. Higher values make the camera follow faster, lower values are smoother but may feel laggy.</FollowMe.SmoothSpeed.Tooltip>
 
-	<Fluffy.FollowMe.KeyBinds>Key bindings</Fluffy.FollowMe.KeyBinds>
-	<Fluffy.FollowMe.KeyBinds.FollowMe>Toggle following selected</Fluffy.FollowMe.KeyBinds.FollowMe>
-	<Fluffy.FollowMe.KeyBinds.CinematicCamera>Toggle cinematic camera</Fluffy.FollowMe.KeyBinds.CinematicCamera>
+        <Fluffy.FollowMe.KeyBinds>Key bindings</Fluffy.FollowMe.KeyBinds>
+        <Fluffy.FollowMe.KeyBinds.FollowMe>Toggle following selected</Fluffy.FollowMe.KeyBinds.FollowMe>
+        <Fluffy.FollowMe.KeyBinds.CinematicCamera>Toggle cinematic camera</Fluffy.FollowMe.KeyBinds.CinematicCamera>
 
-	<Fluffy.FollowMe.CinematicCamera>Cinematic Camera</Fluffy.FollowMe.CinematicCamera>
-	<Fluffy.FollowMe.CinematicCamera.Off>Off</Fluffy.FollowMe.CinematicCamera.Off>
-	<Fluffy.FollowMe.CameraStart>Starting camera "{0}"</Fluffy.FollowMe.CameraStart>
-	<Fluffy.FollowMe.CameraStop>Stopping camera "{0}"</Fluffy.FollowMe.CameraStop>
-	<Fluffy.FollowMe.Cinematics.NoValidTargets>Stopping cinematic camera: No valid targets.</Fluffy.FollowMe.Cinematics.NoValidTargets>
+        <Fluffy.FollowMe.CinematicCamera>Cinematic Camera</Fluffy.FollowMe.CinematicCamera>
+        <Fluffy.FollowMe.CinematicCamera.Off>Off</Fluffy.FollowMe.CinematicCamera.Off>
+        <Fluffy.FollowMe.CameraStart>Starting camera "{0}"</Fluffy.FollowMe.CameraStart>
+        <Fluffy.FollowMe.CameraStop>Stopping camera "{0}"</Fluffy.FollowMe.CameraStop>
+        <Fluffy.FollowMe.Cinematics.NoValidTargets>Stopping cinematic camera: No valid targets.</Fluffy.FollowMe.Cinematics.NoValidTargets>
+
+        <Fluffy.FollowMe.Cinematics.Settings>Cinematic Camera Settings</Fluffy.FollowMe.Cinematics.Settings>
+        <Fluffy.FollowMe.Cinematics.SecondsOfFameMin>Min follow time (seconds)</Fluffy.FollowMe.Cinematics.SecondsOfFameMin>
+        <Fluffy.FollowMe.Cinematics.SecondsOfFameMin.Tooltip>Minimum time the cinematic camera follows a target. Set to 0 to use the default value.</Fluffy.FollowMe.Cinematics.SecondsOfFameMin.Tooltip>
+        <Fluffy.FollowMe.Cinematics.SecondsOfFameMax>Max follow time (seconds)</Fluffy.FollowMe.Cinematics.SecondsOfFameMax>
+        <Fluffy.FollowMe.Cinematics.SecondsOfFameMax.Tooltip>Maximum time the cinematic camera follows a target. Set to 0 to use the default value.</Fluffy.FollowMe.Cinematics.SecondsOfFameMax.Tooltip>
 
 </LanguageData>

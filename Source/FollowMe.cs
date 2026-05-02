@@ -27,6 +27,10 @@ namespace FollowMe {
         private static bool  _enabled = true;
         private static Thing _followedThing;
 
+        // smooth camera tracking state
+        private static Vector3 _lastCameraTarget;
+        private static bool    _hasLastTarget;
+
         private readonly KeyBindingDef[] _followBreakingKeyBindingDefs =
         {
             KeyBindingDefOf.MapDolly_Down,
@@ -106,6 +110,7 @@ namespace FollowMe {
         private static void StartFollow(Thing thing) {
             _followedThing = thing ?? throw new ArgumentNullException(nameof(thing));
             _currentlyFollowing = true;
+            _hasLastTarget = false;
 
             Mod.DoMessage("FollowMe.Follow".Translate(FollowedLabel), MessageTypeDefOf.PositiveEvent);
         }
@@ -122,6 +127,7 @@ namespace FollowMe {
             _followedThing = null;
             _currentlyFollowing = false;
             _cameraHasJumpedAtLeastOnce = false;
+            _hasLastTarget = false;
 
             CinematicCameraManager.Stop(null, false);
         }
@@ -211,7 +217,7 @@ namespace FollowMe {
 
         private static void TryJumpSmoothInternal(Thing thing) {
             // copypasta from Verse.CameraJumper.TryJumpInternal( Thing ),
-            // but with drawPos instead of PositionHeld.
+            // but with smooth interpolation instead of hard jump.
             if (Current.ProgramState != ProgramState.Playing) {
                 return;
             }
@@ -224,9 +230,26 @@ namespace FollowMe {
                     if (!flag) {
                         SoundDefOf.MapSelected.PlayOneShotOnCamera();
                     }
+                    // reset interpolation when switching maps
+                    _hasLastTarget = false;
                 }
 
-                Find.CameraDriver.JumpToCurrentMapLoc(thing.DrawPos); // <---
+                Vector3 targetPos = thing.DrawPos;
+
+                if (Settings.smoothCamera) {
+                    // Smooth interpolation: lerp from last position towards target
+                    if (_hasLastTarget) {
+                        // Use the camera's current root position as the starting point for interpolation
+                        Vector3 currentCamPos = CameraRootPosition;
+                        // Lerp with configurable speed (higher = faster tracking)
+                        float lerpFactor = Mathf.Clamp01(Settings.smoothSpeed * Time.deltaTime);
+                        targetPos = Vector3.Lerp(currentCamPos, targetPos, lerpFactor);
+                    }
+                    _lastCameraTarget = targetPos;
+                    _hasLastTarget = true;
+                }
+
+                Find.CameraDriver.JumpToCurrentMapLoc(targetPos);
             } else {
                 StopFollow("invalid thing position");
             }

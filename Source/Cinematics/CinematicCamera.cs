@@ -30,6 +30,20 @@ namespace FollowMe {
             }
         }
 
+        /// <summary>
+        /// Returns the effective secondsOfFame range, using settings overrides if set ( > 0 ),
+        /// otherwise falling back to the Def's default value.
+        /// </summary>
+        public IntRange EffectiveSecondsOfFame {
+            get {
+                int min = Settings.secondsOfFameMin > 0 ? Settings.secondsOfFameMin : secondsOfFame.min;
+                int max = Settings.secondsOfFameMax > 0 ? Settings.secondsOfFameMax : secondsOfFame.max;
+                // ensure min <= max
+                if (min > max) max = min;
+                return new IntRange(min, max);
+            }
+        }
+
         public virtual Thing Subject {
             get => _currentSubject;
             protected set {
@@ -70,8 +84,9 @@ namespace FollowMe {
             Thing target = targets.MaxBy( t => Worker.InterestFor( t ) * CooldownFactor( t ) );
 
             Subject = target;
-            _ticksOfFame = Rand.Range(GenTicks.TicksPerRealSecond * secondsOfFame.min,
-                                       GenTicks.TicksPerRealSecond * secondsOfFame.max);
+            IntRange effectiveRange = EffectiveSecondsOfFame;
+            _ticksOfFame = Rand.Range(GenTicks.TicksPerRealSecond * effectiveRange.min,
+                                       GenTicks.TicksPerRealSecond * effectiveRange.max);
         }
 
         public virtual float CooldownFactor(Thing thing) {

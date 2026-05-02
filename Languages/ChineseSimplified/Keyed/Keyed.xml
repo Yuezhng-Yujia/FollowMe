@@ -1,11 +1,46 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- 跟随相关 -->
   <FollowMe.Cancel>不再跟随{0}</FollowMe.Cancel>
   <FollowMe.Follow>镜头跟随{0}中。</FollowMe.Follow>
 
   <FollowMe.RejectMultiple>选取目标过多，无法跟随。</FollowMe.RejectMultiple>
   <FollowMe.RejectNoSelection>没有选取任何目标，无法跟随。</FollowMe.RejectNoSelection>
   <FollowMe.RejectNotAThing>目标无效，无法跟随。</FollowMe.RejectNotAThing>
+
+  <!-- Mod 名称 -->
+  <Fluffy.FollowMe>跟随镜头</Fluffy.FollowMe>
+
+  <!-- 设置界面 -->
+  <FollowMe.Notifications>显示通知</FollowMe.Notifications>
+  <FollowMe.Notifications.Tooltip>跟随目标变更时是否显示通知？</FollowMe.Notifications.Tooltip>
+  <FollowMe.Sounds>播放音效</FollowMe.Sounds>
+  <FollowMe.Sounds.Tooltip>跟随目标变更时是否播放音效？</FollowMe.Sounds.Tooltip>
+  <FollowMe.EdgeDetection>鼠标边缘检测</FollowMe.EdgeDetection>
+  <FollowMe.EdgeDetection.Tooltip>当鼠标靠近屏幕边缘时是否停止跟随？</FollowMe.EdgeDetection.Tooltip>
+  <FollowMe.SmoothCamera>平滑镜头</FollowMe.SmoothCamera>
+  <FollowMe.SmoothCamera.Tooltip>启用后镜头会平滑移动到跟随目标位置，而非直接跳转。可减少跟随时的抖动感。</FollowMe.SmoothCamera.Tooltip>
+  <FollowMe.SmoothSpeed>平滑速度</FollowMe.SmoothSpeed>
+  <FollowMe.SmoothSpeed.Tooltip>镜头平滑移动的速度。数值越大移动越快，数值越小越平滑但可能有延迟感。</FollowMe.SmoothSpeed.Tooltip>
+
+  <!-- 快捷键 -->
+  <Fluffy.FollowMe.KeyBinds>快捷键设置</Fluffy.FollowMe.KeyBinds>
+  <Fluffy.FollowMe.KeyBinds.FollowMe>切换跟随选中目标</Fluffy.FollowMe.KeyBinds.FollowMe>
+  <Fluffy.FollowMe.KeyBinds.CinematicCamera>切换电影镜头</Fluffy.FollowMe.KeyBinds.CinematicCamera>
+
+  <!-- 电影镜头 -->
+  <Fluffy.FollowMe.CinematicCamera>电影镜头</Fluffy.FollowMe.CinematicCamera>
+  <Fluffy.FollowMe.CinematicCamera.Off>关闭</Fluffy.FollowMe.CinematicCamera.Off>
+  <Fluffy.FollowMe.CameraStart>启动镜头「{0}」</Fluffy.FollowMe.CameraStart>
+  <Fluffy.FollowMe.CameraStop>停止镜头「{0}」</Fluffy.FollowMe.CameraStop>
+  <Fluffy.FollowMe.Cinematics.NoValidTargets>停止电影镜头：没有有效目标。</Fluffy.FollowMe.Cinematics.NoValidTargets>
+
+  <!-- 电影镜头设置 -->
+  <Fluffy.FollowMe.Cinematics.Settings>电影镜头设置</Fluffy.FollowMe.Cinematics.Settings>
+  <Fluffy.FollowMe.Cinematics.SecondsOfFameMin>最小跟随时间（秒）</Fluffy.FollowMe.Cinematics.SecondsOfFameMin>
+  <Fluffy.FollowMe.Cinematics.SecondsOfFameMin.Tooltip>电影镜头跟随某个目标的最短时间。</Fluffy.FollowMe.Cinematics.SecondsOfFameMin.Tooltip>
+  <Fluffy.FollowMe.Cinematics.SecondsOfFameMax>最大跟随时间（秒）</Fluffy.FollowMe.Cinematics.SecondsOfFameMax>
+  <Fluffy.FollowMe.Cinematics.SecondsOfFameMax.Tooltip>电影镜头跟随某个目标的最长时间。</Fluffy.FollowMe.Cinematics.SecondsOfFameMax.Tooltip>
 
 </LanguageData>

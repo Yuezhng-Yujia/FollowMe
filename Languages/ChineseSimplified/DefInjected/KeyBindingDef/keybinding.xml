@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- In-game camera -->
-
+  <!-- 快捷键 -->
   <FollowSelected.label>镜头跟随</FollowSelected.label>
-
 
 </LanguageData>
